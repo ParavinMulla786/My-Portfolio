@@ -1,125 +1,142 @@
 import React from 'react';
 import myimg from '../assets/myimg.jpg';
+import skills from './skills'; // Import skills from separate file
 
 function About() {
   return (
     <div className="container py-5">
-
-      {/* ================= TOP SECTION ================= */}
-      <div className="row align-items-center mb-5">
-
-        {/* LEFT TEXT */}
-        <div className="col-md-6">
-          <h2 className="fw-bold">About Me</h2>
-
-          <p className="mt-3">
-            Hi, I'm a passionate Full Stack Developer who loves building
-            modern and responsive web applications.
+      {/* ================= ABOUT SECTION ================= */}
+      <div className="row align-items-center gy-4 mb-5">
+        {/* LEFT CONTENT */}
+        <div className="col-lg-6">
+          <h1 className="fw-bold mb-3">About Me</h1>
+          
+          <p className="text-muted fs-5">
+            Hello! I'm <strong>Paravin Nasirhusen Mulla</strong>, a passionate
+            Full Stack Developer and Computer Science Engineering student.
           </p>
-
+          
           <p>
-            I specialize in MERN Stack (MongoDB, Express, React, Node.js)
-            and enjoy solving real-world problems through code.
+            I enjoy building responsive and scalable web applications using
+            modern technologies like React, Spring Boot, Node.js, and MongoDB.
           </p>
-
+          
           <p>
-            My goal is to become a strong software engineer and contribute
-            to impactful projects.
+            My goal is to continuously improve my development skills and
+            contribute to impactful software projects.
           </p>
         </div>
-
-        {/* IMAGE */}
-        <div className="col-md-6 text-center">
+        
+        {/* RIGHT IMAGE */}
+        <div className="col-lg-6 text-center">
           <img
             src={myimg}
-            alt="Profile"
-            className="img-fluid rounded shadow"
-            style={{ maxHeight: "350px" }}
+            alt="Paravin Mulla"
+            className="img-fluid rounded-4 shadow-lg"
+            style={{ maxHeight: '400px', objectFit: 'cover' }}
           />
         </div>
-
       </div>
-
-      {/* ================= EDUCATION ================= */}
-      <h3 className="fw-bold text-center mb-4">
-        Education 🎓
-      </h3>
-
-      <div className="row mb-5">
-
-        <div className="col-md-4 mb-3">
-          <div className="card p-3 shadow-sm h-100">
-            <h5>B.Tech (CSE)</h5>
-            <p>Nanasaheb Mahadik College of Engineering</p>
-            <small>2022 – 2026</small>
-            <div className="fw-bold text-success mt-2">CGPA: 8.5</div>
+      
+      {/* ================= EDUCATION SECTION ================= */}
+      <div className="mb-5">
+        <h2 className="fw-bold text-center mb-4">Education 🎓</h2>
+        
+        <div className="row gy-4">
+          {/* BTECH */}
+          <div className="col-md-4">
+            <div className="card border-0 shadow-sm h-100 p-3">
+              <div className="card-body">
+                <h5 className="fw-bold">B.Tech - Computer Science</h5>
+                <p className="mb-1">Nanasaheb Mahadik College of Engineering, Peth</p>
+                <small className="text-muted">2022 – 2026</small>
+                <div className="mt-3 text-success fw-bold">CGPA: 8.5</div>
+              </div>
+            </div>
+          </div>
+          
+          {/* HSC */}
+          <div className="col-md-4">
+            <div className="card border-0 shadow-sm h-100 p-3">
+              <div className="card-body">
+                <h5 className="fw-bold">HSC - Science</h5>
+                <p className="mb-1">Arts, Commerce & Science College</p>
+                <small className="text-muted">2022</small>
+                <div className="mt-3 text-primary fw-bold">63%</div>
+              </div>
+            </div>
+          </div>
+          
+          {/* SSC */}
+          <div className="col-md-4">
+            <div className="card border-0 shadow-sm h-100 p-3">
+              <div className="card-body">
+                <h5 className="fw-bold">SSC</h5>
+                <p className="mb-1">Shivaji High School, Bavachi</p>
+                <small className="text-muted">2020</small>
+                <div className="mt-3 text-success fw-bold">91.60%</div>
+              </div>
+            </div>
           </div>
         </div>
-
-        <div className="col-md-4 mb-3">
-          <div className="card p-3 shadow-sm h-100">
-            <h5>HSC (Science)</h5>
-            <p>Arts, Commerce and Science College</p>
-            <small>2022</small>
-            <div className="fw-bold text-primary mt-2">63%</div>
-          </div>
-        </div>
-
-        <div className="col-md-4 mb-3">
-          <div className="card p-3 shadow-sm h-100">
-            <h5>SSC</h5>
-            <p>Shivaji High School</p>
-            <small>2020</small>
-            <div className="fw-bold text-success mt-2">91.60%</div>
-          </div>
-        </div>
-
       </div>
-
-      {/* ================= TECHNICAL SKILLS ================= */}
-      <h3 className="fw-bold text-center mb-4">
-        Technical Skills ⚡
-      </h3>
-
-      <div className="row">
-
-        <div className="col-md-6 mb-3">
-          <div className="card p-3 shadow-sm h-100">
-            <h5>Programming Languages</h5>
-            <p>Java (Core, OOP, Collections), Python (Basic), C</p>
+      
+      {/* ================= SKILLS SECTION ================= */}
+      <div>
+        <h2 className="fw-bold text-center mb-4">Technical Skills ⚡</h2>
+        
+        <div className="row gy-4">
+          {/* Programming Languages */}
+          <div className="col-md-6">
+            <div className="card border-0 shadow-sm h-100 p-3">
+              <div className="card-body">
+                <h5 className="fw-bold">Programming Languages</h5>
+                <p>{skills.programming.join(", ")}</p>
+              </div>
+            </div>
+          </div>
+          
+          {/* Backend */}
+          <div className="col-md-6">
+            <div className="card border-0 shadow-sm h-100 p-3">
+              <div className="card-body">
+                <h5 className="fw-bold">Backend & Frameworks</h5>
+                <p>{skills.backend.join(", ")}</p>
+              </div>
+            </div>
+          </div>
+          
+          {/* Frontend */}
+          <div className="col-md-6">
+            <div className="card border-0 shadow-sm h-100 p-3">
+              <div className="card-body">
+                <h5 className="fw-bold">Frontend Technologies</h5>
+                <p>{skills.frontend.join(", ")}</p>
+              </div>
+            </div>
+          </div>
+          
+          {/* Database */}
+          <div className="col-md-6">
+            <div className="card border-0 shadow-sm h-100 p-3">
+              <div className="card-body">
+                <h5 className="fw-bold">Databases</h5>
+                <p>{skills.database.join(", ")}</p>
+              </div>
+            </div>
+          </div>
+          
+          {/* Tools */}
+          <div className="col-12">
+            <div className="card border-0 shadow-sm p-3">
+              <div className="card-body">
+                <h5 className="fw-bold">Tools & Platforms</h5>
+                <p className="mb-0">{skills.tools.join(", ")}</p>
+              </div>
+            </div>
           </div>
         </div>
-
-        <div className="col-md-6 mb-3">
-          <div className="card p-3 shadow-sm h-100">
-            <h5>Backend</h5>
-            <p>Spring Boot, REST APIs, Microservices (Basic)</p>
-          </div>
-        </div>
-
-        <div className="col-md-6 mb-3">
-          <div className="card p-3 shadow-sm h-100">
-            <h5>Frontend</h5>
-            <p>HTML5, CSS3, JavaScript, React, Bootstrap</p>
-          </div>
-        </div>
-
-        <div className="col-md-6 mb-3">
-          <div className="card p-3 shadow-sm h-100">
-            <h5>Databases</h5>
-            <p>MySQL, MongoDB</p>
-          </div>
-        </div>
-
-        <div className="col-12 mb-3">
-          <div className="card p-3 shadow-sm">
-            <h5>Tools</h5>
-            <p>VS Code, Eclipse, GitHub, Postman, MongoDB, Figma</p>
-          </div>
-        </div>
-
       </div>
-
     </div>
   );
 }
